@@ -1,0 +1,59 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#fav-colors{
+text-decoration: underline;
+color: #923834;
+     font-family: "Oswald", sans-serif;
+}
+.para-align1{
+    text-align: center;
+    
+}
+nav ul li{
+    list-style-type: none;
+    
+}
+div{
+    background-color: coral;
+    margin: 0 auto;
+    width: 300px;
+}
+span{
+    background-color: rgb(133, 127, 255);
+    color: red;
+    text-transform: uppercase;
+    
+}
+img{
+    height: 300px;
+    width: 200px;
+}
+#Items{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+    color: blanchedalmond;
+    
+      font-family: "Oswald", sans-serif;
+
+}
+nav{
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+nav ul li a:hover{
+    background-color: #555;
+    border-radius: 4px;
+    color: red;
+}

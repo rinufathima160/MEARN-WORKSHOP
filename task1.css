@@ -1,0 +1,49 @@
+h3{
+  width: 60px;
+    text-align: center;
+    height: 10px;
+    border-radius: 4px;
+    padding: 15px 10px;
+    color: white;
+}
+.btn1{
+    background-color: aqua;
+    color: #000;
+  
+}
+.btn2{
+    background-color: red;
+   
+    width: 100px;
+    
+}
+.btn3{
+    background-color: green;
+    width: 110px;
+    border-radius: 20px;
+   
+    
+    
+}
+.btn4{
+    background-color: blue;
+    width: 100px;
+    
+}
+#div1{
+    display: flex;
+    justify-content: space-between;
+}
+.btn2:hover{
+    background-color: rgb(212, 80, 80);
+    color: black;
+}
+.btn3:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0,0.3);
+}
+
+.btn4:hover{
+ background-color:lightblue;
+    color: black;   
+}

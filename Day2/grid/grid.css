@@ -1,0 +1,17 @@
+.item{
+    background-color: lightblue;
+    border: 1px solid grey;
+    text-align: center;
+    padding: 20px;
+}
+
+.body{
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+    gap: 10px;
+    /* grid-template-columns: 1fr 2fr 3fr; */
+    /* grid-template-columns: repeat(4,100px); */
+}
